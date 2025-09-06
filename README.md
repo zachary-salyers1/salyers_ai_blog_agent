@@ -2,6 +2,8 @@
 
 An AI-powered blog content generation system using CrewAI and Claude Sonnet for creating SEO-optimized blog posts about AI automation for small businesses.
 
+**Repository:** https://github.com/zachary-salyers1/salyers_ai_blog_agent
+
 ## Features
 
 - **AI-Powered Content Generation**: Uses Claude Sonnet model for high-quality content
@@ -10,6 +12,8 @@ An AI-powered blog content generation system using CrewAI and Claude Sonnet for 
 - **Content Calendar Planning**: Research and plan topics for months ahead
 - **Multiple Workflows**: Full SEO workflow, quick generation, or outline-only
 - **Streamlit Web Interface**: User-friendly GUI for easy content generation
+- **Automatic Summarization**: 2-3 sentence summaries for each blog post
+- **Content Categorization**: Auto-classification into 8 categories (Business Automation, Case Studies, etc.)
 - **Markdown Output**: All content generated in web-ready Markdown format
 
 ## Installation
